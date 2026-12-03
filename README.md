@@ -2,7 +2,7 @@
 
 Einseitige Website für Entrümpelung und Baustellenräumung.
 
-Gebaut mit [React](https://react.dev) und [Vite](https://vite.dev), Animationen mit [GSAP](https://github.com/greensock/GSAP), sanftes Scrollen mit [Lenis](https://github.com/darkroomengineering/lenis) und Komponenten aus [React Bits](https://github.com/DavidHDev/react-bits) (SplitText, AnimatedContent, SpotlightCard, unverändert kopiert nach `src/components/reactbits/`, Lizenz liegt daneben).
+Gebaut mit [React](https://react.dev) und [Vite](https://vite.dev), Animationen mit [GSAP](https://github.com/greensock/GSAP), sanftes Scrollen mit [Lenis](https://github.com/darkroomengineering/lenis) und Komponenten aus [React Bits](https://github.com/DavidHDev/react-bits) (SplitText, AnimatedContent, unverändert kopiert nach `src/components/reactbits/`, Lizenz liegt daneben).
 
 ## Starten
 

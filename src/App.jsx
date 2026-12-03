@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import SplitText from './components/reactbits/SplitText.jsx';
 import AnimatedContent from './components/reactbits/AnimatedContent.jsx';
-import SpotlightCard from './components/reactbits/SpotlightCard.jsx';
 import useSmoothScroll from './useSmoothScroll.js';
 
 // Platzhalter: hier eure echten Daten eintragen.
@@ -81,7 +80,7 @@ export default function App() {
       <header className="top">
         <div className="wrap">
           <a className="logo" href="#start" onClick={e => scrollTo(e, 'start')}>
-            SCHÄRER <span>&amp;</span> SYRI
+            Schärer &amp; Syri
           </a>
           <nav className="main" aria-label="Hauptnavigation">
             <a href="#angebot" onClick={e => scrollTo(e, 'angebot')}>Angebot</a>
@@ -130,7 +129,7 @@ export default function App() {
             <div className="split">
               {ANGEBOT.map((a, i) => (
                 <AnimatedContent key={a.titel} distance={50} delay={i * 0.12}>
-                  <SpotlightCard className="aud" theme="light" spotlightColor="#e2571b" intensity={0.5}>
+                  <div className="aud">
                     <h3>{a.titel}</h3>
                     <p>{a.text}</p>
                     <ul>
@@ -138,7 +137,7 @@ export default function App() {
                         <li key={p}>{p}</li>
                       ))}
                     </ul>
-                  </SpotlightCard>
+                  </div>
                 </AnimatedContent>
               ))}
             </div>
