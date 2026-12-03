@@ -1,17 +1,17 @@
-/* Ruhiges, helles Design: eine Schrift, viel Weissraum, Orange nur als kleiner Akzent */
+/* Ruhiges, helles Design: eine Schrift, viel Weissraum, Hellblau als Akzent */
 :root {
-  --bg: #fbf9f6;
-  --soft: #f4efe8;
+  --bg: #ffffff;
+  --soft: #f3f7fb;
   --card: #ffffff;
-  --hero: #fbe9dc;
-  --ink: #1c1a17;
-  --muted: #6e6860;
-  --line: #e9e3da;
-  --accent: #d9531e;
-  --accent-soft: #fbe2d3;
-  --btn: #1c1a17;
+  --hero: #e4f1fc;
+  --ink: #14191e;
+  --muted: #5f6b75;
+  --line: #e3e9ef;
+  --accent: #2b8fd9;
+  --accent-soft: #e1effb;
+  --btn: #14191e;
   --btn-ink: #ffffff;
-  --head: rgba(251, 249, 246, .85);
+  --head: rgba(255, 255, 255, .85);
   --font: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --r: 14px;
   color-scheme: light;
@@ -22,12 +22,12 @@
   --bg: #111111;
   --soft: #1a1a1a;
   --card: #1f1f1f;
-  --hero: #1d1714;
+  --hero: #111a22;
   --ink: #f2f2f0;
   --muted: #9a9a96;
   --line: #2c2c2a;
-  --accent: #ef6a33;
-  --accent-soft: #3a2117;
+  --accent: #6cb8f0;
+  --accent-soft: #16293a;
   --btn: #f2f2f0;
   --btn-ink: #111111;
   --head: rgba(17, 17, 17, .85);
@@ -110,7 +110,7 @@ section.no-top { padding-top: 0; }
 /* Angebot */
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
 .split > * { min-width: 0; }
-.aud { background: var(--card); border: 1px solid var(--line); box-shadow: 0 1px 2px rgba(0, 0, 0, .03), 0 12px 32px -18px rgba(60, 40, 20, .18); border-radius: var(--r); padding: 32px; display: grid; gap: 14px; align-content: start; height: 100%; }
+.aud { background: var(--card); border: 1px solid var(--line); box-shadow: 0 1px 2px rgba(0, 0, 0, .03), 0 12px 32px -18px rgba(20, 60, 100, .16); border-radius: var(--r); padding: 32px; display: grid; gap: 14px; align-content: start; height: 100%; }
 .aud p { color: var(--muted); }
 .aud ul { margin: 4px 0 0; padding: 0; list-style: none; display: grid; gap: 8px; }
 .aud li { position: relative; padding-left: 22px; }
