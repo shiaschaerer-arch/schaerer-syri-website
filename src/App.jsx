@@ -7,7 +7,7 @@ import useSmoothScroll from './useSmoothScroll.js';
 const KONTAKT = {
   telefon: 'Telefonnummer',
   email: 'E-Mail-Adresse',
-  region: 'Region'
+  region: 'Aargau, Solothurn, Zürich'
 };
 
 const ANGEBOT = [
@@ -133,7 +133,7 @@ export default function App() {
         <section className="hero">
           <div className="wrap">
             <p className="eyebrow">
-              Entrümpelung &amp; Baustellenräumung · <Platzhalter>{KONTAKT.region}</Platzhalter>
+              Entrümpelung &amp; Baustellenräumung · {KONTAKT.region}
             </p>
             <h1>
               <SplitText text="Ihre Fachkräfte bauen." tag="span" textAlign="left" trigger="load" delay={30} duration={1} />{' '}
@@ -218,7 +218,7 @@ export default function App() {
                 </div>
                 <div>
                   <p className="k">Einsatzgebiet</p>
-                  <p className="v"><Platzhalter>{KONTAKT.region}</Platzhalter></p>
+                  <p className="v">{KONTAKT.region}</p>
                 </div>
               </div>
               <Kontaktformular />
